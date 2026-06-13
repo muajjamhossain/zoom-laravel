@@ -1,6 +1,6 @@
 # zoom-laravel
 
-[![Latest Stable Version](http://poser.pugx.org/jubaer/zoom-laravel/v)](https://packagist.org/packages/jubaer/zoom-laravel) [![Total Downloads](http://poser.pugx.org/jubaer/zoom-laravel/downloads)](https://packagist.org/packages/jubaer/zoom-laravel) [![Latest Unstable Version](http://poser.pugx.org/jubaer/zoom-laravel/v/unstable)](https://packagist.org/packages/jubaer/zoom-laravel) [![License](http://poser.pugx.org/jubaer/zoom-laravel/license)](https://packagist.org/packages/jubaer/zoom-laravel) [![PHP Version Require](http://poser.pugx.org/jubaer/zoom-laravel/require/php)](https://packagist.org/packages/jubaer/zoom-laravel)
+[![Latest Stable Version](http://poser.pugx.org/muajjam/zoom-laravel/v)](https://packagist.org/packages/muajjam/zoom-laravel) [![Total Downloads](http://poser.pugx.org/muajjam/zoom-laravel/downloads)](https://packagist.org/packages/muajjam/zoom-laravel) [![Latest Unstable Version](http://poser.pugx.org/muajjam/zoom-laravel/v/unstable)](https://packagist.org/packages/muajjam/zoom-laravel) [![License](http://poser.pugx.org/muajjam/zoom-laravel/license)](https://packagist.org/packages/muajjam/zoom-laravel) [![PHP Version Require](http://poser.pugx.org/muajjam/zoom-laravel/require/php)](https://packagist.org/packages/muajjam/zoom-laravel)
 
 The Laravel Zoom API Client is a powerful and comprehensive package designed to provide Laravel users with a unified and consistent approach to integrating Zoom APIs into their applications. With this package, developers can seamlessly interact with Zoom's feature-rich video communication platform, enabling them to create, manage, and enhance their Zoom meetings and webinars effortlessly.
 
@@ -9,7 +9,7 @@ The Laravel Zoom API Client is a powerful and comprehensive package designed to 
 You can install the package via composer:
 
 ```bash
-composer require jubaer/zoom-laravel
+composer require muajjam/zoom-laravel
 ```
 
 ### Configuration file
@@ -17,7 +17,7 @@ composer require jubaer/zoom-laravel
 Publish the configuration file
 
 ```bash
-php artisan vendor:publish --provider="Jubaer\Zoom\ZoomServiceProvider"
+php artisan vendor:publish --provider="mMajjam\Zoom\ZoomServiceProvider"
 ```
 
 #### then add config/app.php
@@ -25,7 +25,7 @@ php artisan vendor:publish --provider="Jubaer\Zoom\ZoomServiceProvider"
 ```php
 'providers' => [
     // ...
-    Jubaer\Zoom\ZoomServiceProvider::class,
+    Muajjam\Zoom\ZoomServiceProvider::class,
 ];
 ```
 
@@ -34,7 +34,7 @@ php artisan vendor:publish --provider="Jubaer\Zoom\ZoomServiceProvider"
 ```php
 'aliases' => [
     // ...
-    'Zoom' => Jubaer\Zoom\Facades\Zoom::class,
+    'Zoom' => Muajjam\Zoom\Facades\Zoom::class,
 ];
 ```
 
@@ -85,8 +85,6 @@ for a user specific user zoom configuration add User model:
 - then activate your app
 - then copy your API Key and API Secret
 
-
-
 ## Usage
 
 At present we cover the following modules
@@ -129,7 +127,6 @@ At present we cover the following modules
                 ]);
 
 ```
-
 
 ### Get a meeting
 
@@ -241,27 +238,23 @@ At present we cover the following modules
     $meetings = Zoom::recoverMeeting($meetingId);
 ```
 
-
 ### Get all users
 
 ```php
     $users = Zoom::getUsers(['status' => 'active']); // values are 'active', 'inactive', 'pending'. default is active. and you can pass page_size and page_number as well
 ```
 
-
 ### Changelog
 
 Please see [CHANGELOG](CHANGELOG.md) for more information what has changed recently.
 
-
-
 ### Security
 
-If you discover any security related issues, please email jubaer01.cse@gmail.com instead of using the issue tracker.
+If you discover any security related issues, please email <muajjam01.cse@gmail.com> instead of using the issue tracker.
 
 ## Credits
 
-- [Jubaer Hossain](https://github.com/JubaerHossain)
+- [muajjam Hossain](https://github.com/muajjamHossain)
 
 ## License
 
